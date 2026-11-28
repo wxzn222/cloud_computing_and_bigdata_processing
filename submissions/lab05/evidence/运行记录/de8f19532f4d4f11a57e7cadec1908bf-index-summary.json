@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "de8f19532f4d4f11a57e7cadec1908bf",
+    "captured_at": "2026-11-28T13:01:30.531611+00:00",
+    "stage": "index-summary"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import json; d=json.load(open('outputs/lab05/retrieval.json',encoding='utf-8')); print('mode=',d['mode']); print('model=',d['model_id'],d['model_revision']); print('source_rows=',d['source_rows'],'active_documents=',d['active_documents'],'chunks=',d['chunks']); print('index_version=',d['index_version']); print('data_version=',d['data_version']); print('tfidf_top3=',[(h['doc_id'],h['chunk_id'],round(h['score'],6)) for h in d['comparison']['tfidf']]); print('bm25_top3=',[(h['doc_id'],round(h['score'],6)) for h in d['comparison']['bm25']]); print('rrf_top3=',[(h['doc_id'],round(h['score'],6)) for h in d['comparison']['hybrid']])"
+  ],
+  "exit_code": 0,
+  "stdout": "mode= lexical\nmodel= character-bigram-tfidf coursekit-v1\nsource_rows= 16 active_documents= 13 chunks= 13\nindex_version= e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\ndata_version= 386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\ntfidf_top3= [('cache', 'cache@v1:0-69', 0.332905), ('upload', 'upload@v1:0-70', 0.151696), ('access', 'access@v1:0-84', 0.0)]\nbm25_top3= [('cache', 7.075022), ('upload', 4.387245), ('access', 0.0)]\nrrf_top3= [('cache', 0.032787), ('upload', 0.032258), ('access', 0.031746)]\n",
+  "stderr": ""
+}

@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab05/knowledge.manifest.json",
+  "sha256": "11d78647a828ae495dec086324caff4c90d27cf38058852ac3dd3d002c011a77",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "ba2e9027a6ed4021ba417d2fe7d1a56c",
+    "captured_at": "2026-11-28T13:00:15.399842+00:00",
+    "stage": "knowledge-manifest"
+  }
+}

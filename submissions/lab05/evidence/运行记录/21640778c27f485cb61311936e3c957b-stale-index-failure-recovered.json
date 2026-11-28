@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "21640778c27f485cb61311936e3c957b",
+    "captured_at": "2026-11-28T12:59:41.541807+00:00",
+    "stage": "stale-index-failure-recovered"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab05\\02_代码与改动\\evidence_probe_stale_index.py"
+  ],
+  "exit_code": 0,
+  "stdout": "EXPECTED_FAILURE 源文档已变化，旧索引拒绝服务；重新运行 lab05\nold_index_version= e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\nnew_index_version= 0cd03d8368f404ccb7fb9cce0282f2a7f7b19e081c69f4fe42d8c54f91aa25e3\nversion_changed= True\nsource_sha256_changed= True\n",
+  "stderr": ""
+}

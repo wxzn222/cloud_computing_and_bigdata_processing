@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab05/knowledge.json",
+  "sha256": "965538cd2da445f0b6869227c9b72ed51f3b475c6fcb591d497f9eefb06c8858",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "da32b59020f04c16a7a6c1b9953d4b70",
+    "captured_at": "2026-11-28T13:06:28.984305+00:00",
+    "stage": "knowledge-index"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "b4ed1326e6c843028a7a17a11e84f617",
+    "captured_at": "2026-11-28T12:59:30.361828+00:00",
+    "stage": "query-failure-synonym"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import search; q='每星期计算额度多少？'; print([(h['doc_id'],h['version'],h['chunk_id'],round(h['score'],6)) for h in search(q,role='public',k=3,method='tfidf')])"
+  ],
+  "exit_code": 0,
+  "stdout": "[('access', 1, 'access@v1:0-84', 0.0), ('budget', 1, 'budget@v1:0-78', 0.0), ('cache', 1, 'cache@v1:0-69', 0.0)]\n",
+  "stderr": ""
+}

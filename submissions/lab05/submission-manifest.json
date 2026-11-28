@@ -1,0 +1,519 @@
+{
+  "kind": "coursekit.submission",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "514c8cc66d324e2386dc39557a9941f9",
+    "captured_at": "2026-11-28T13:07:01.283169+00:00",
+    "stage": "submission"
+  },
+  "report": {
+    "file": "01_实验报告/实验报告_何嘉欣_2410311411.pdf",
+    "sha256": "f025ed803b371582b412d61ff3f6f809010312f352827d4ddfb5e55ad92a92db"
+  },
+  "files": [
+    {
+      "file": "01_实验报告/实验报告_何嘉欣_2410311411.docx",
+      "sha256": "3e3417b3acb26f63818995e5a3821d35f5d7df7018c417b7fc74ab612f127c96"
+    },
+    {
+      "file": "01_实验报告/实验报告_何嘉欣_2410311411.pdf",
+      "sha256": "f025ed803b371582b412d61ff3f6f809010312f352827d4ddfb5e55ad92a92db"
+    },
+    {
+      "file": "02_代码与改动/changes.diff",
+      "sha256": "00c8dcd451343fdfa5ded220f4dd925bd7e9f3fc6ccb53ddb932ab0472eaed98"
+    },
+    {
+      "file": "02_代码与改动/evidence_probe_fail_closed.py",
+      "sha256": "8206028cea3f590fe57aa8265f3388efa8eff72f434fa8c60fc41bbb98e22e6b"
+    },
+    {
+      "file": "02_代码与改动/evidence_probe_stale_index.py",
+      "sha256": "1139cbdb63da8065fa63bb9a3ab63b0169265231b9c6fbc4b2ea8f91f1f8b72d"
+    },
+    {
+      "file": "02_代码与改动/intelligence_before.py",
+      "sha256": "d18e0c42e068cbec4faa10da3ec44767ff5c0b70dae90ad6a8b1b3f472c915e9"
+    },
+    {
+      "file": "02_代码与改动/intelligence_changed.py",
+      "sha256": "e7d62b3a099797aeb27dfa18da0d470da28902570c447053b3bfdc4431323c23"
+    },
+    {
+      "file": "03_业务结果/knowledge.json",
+      "sha256": "965538cd2da445f0b6869227c9b72ed51f3b475c6fcb591d497f9eefb06c8858"
+    },
+    {
+      "file": "03_业务结果/knowledge.json.identity.json",
+      "sha256": "a28cfdc0369926e79263560c8f19de111abaa40eed3bf38c2eb6ac7489055939"
+    },
+    {
+      "file": "03_业务结果/knowledge.manifest.json",
+      "sha256": "11d78647a828ae495dec086324caff4c90d27cf38058852ac3dd3d002c011a77"
+    },
+    {
+      "file": "03_业务结果/knowledge.manifest.json.identity.json",
+      "sha256": "b8dd1c04a7e530c79ebab01c8538cec4601a71bde7aeb13178eeef80971d17b1"
+    },
+    {
+      "file": "03_业务结果/retrieval.json",
+      "sha256": "b92b8805b1bc089a8aacc5d30bdbc4db8b51bcbc0e96ac859bcd83bf1663b057"
+    },
+    {
+      "file": "03_业务结果/retrieval_lexical.json",
+      "sha256": "84ff0908fa6f4d88220f44956398bf0750399edca50e97c59ed062c630c4c4ec"
+    },
+    {
+      "file": "04_数据与清单/data_lineage.json",
+      "sha256": "14bae476b8331689e2c4a08868b848c677c8f93294ee20e0a24268ce2f2cdc66"
+    },
+    {
+      "file": "04_数据与清单/failure_recovery.txt",
+      "sha256": "c82335b3e692332555d382923f804a1c0727f504a6770a5ed2d33d4901ba4bd8"
+    },
+    {
+      "file": "04_数据与清单/query_comparison.md",
+      "sha256": "9a29c9292eca70415b5c9226bbdf7433bcd1a44e3d63dc47eb182ac40389a728"
+    },
+    {
+      "file": "04_数据与清单/文档版本与有效清单.csv",
+      "sha256": "6fb8054652faf843e3f93ccd00e440cc59db9fdd88bb4409f378f5db4b8b69e2"
+    },
+    {
+      "file": "evidence/原始结果/baseline_lexical.json",
+      "sha256": "d0ee75d9df10f1354d41e0175f3a4d71df5b4ff575e1b19c2302db47ad32af75"
+    },
+    {
+      "file": "evidence/原始结果/baseline_lexical.json.identity.json",
+      "sha256": "2c6689e7362096bc4f233fa0b2e66fe067fe9823660395383db35e8b1a0dc72c"
+    },
+    {
+      "file": "evidence/截图/01-environment.png",
+      "sha256": "f3236febb432efd6545facbd643bf63276a72d17a6389eaa75304a8f7dd013c5"
+    },
+    {
+      "file": "evidence/截图/02-version-selection.png",
+      "sha256": "cc1311cc89951544561742b3c21f0aea3c2c07553bd25c70981ca95c5ff68320"
+    },
+    {
+      "file": "evidence/截图/03-index-summary.png",
+      "sha256": "221d2887a22597090c1593d4d4fca6d62df303573bc80d08ecf185a6aa0ee96e"
+    },
+    {
+      "file": "evidence/截图/04-chunk-offsets.png",
+      "sha256": "8173f98580a5689369248d5785bab96528ff5bcb8761963dfe3dc63cae374bd3"
+    },
+    {
+      "file": "evidence/截图/05-permission-baseline.png",
+      "sha256": "74386597b4350ccd9e1cbdbf3a961237c4cf93a4b5f88d025d68400588f7f988"
+    },
+    {
+      "file": "evidence/截图/06-fail-closed.png",
+      "sha256": "eb8db60da264383dc174d82ed52645ec053aeecaa4ebe1ea48cc1b83122d71d3"
+    },
+    {
+      "file": "evidence/截图/07-query-success.png",
+      "sha256": "cedd9c42e8c667cfd8bdcfe0061302afc4770610a989c19d474e588b437d478c"
+    },
+    {
+      "file": "evidence/截图/08-query-synonym-failure.png",
+      "sha256": "7cd319f7bf5cc9821a66d1de0168192331756513d12dd1b8861173520a566d6d"
+    },
+    {
+      "file": "evidence/截图/09-stale-index-recovery.png",
+      "sha256": "857b00a56e688e8a07387f3b8e181d50bf3d956282de4528fd6fc53bd22b3967"
+    },
+    {
+      "file": "evidence/截图/10-final-identity.png",
+      "sha256": "e944f53ce8cb0eb85c07a5e50aa478e2911a4005b6b14665c95b50b3cfaef61f"
+    },
+    {
+      "file": "evidence/运行记录/078c99ca1cac41daaaec7f47072a458c-probe-03.html",
+      "sha256": "189b96095250014c65ecee7bea49e9105ea6e547791f732b799225ba04f30159"
+    },
+    {
+      "file": "evidence/运行记录/078c99ca1cac41daaaec7f47072a458c-probe-03.json",
+      "sha256": "9c2e02770071c3e6f8039bf06c0855ed8f86dd7650899b51a9b020014e3f63ee"
+    },
+    {
+      "file": "evidence/运行记录/21640778c27f485cb61311936e3c957b-stale-index-failure-recovered.html",
+      "sha256": "2102d061b6b80accfe9977deb8adfa8284478234b93d9a6822147444b16ada17"
+    },
+    {
+      "file": "evidence/运行记录/21640778c27f485cb61311936e3c957b-stale-index-failure-recovered.json",
+      "sha256": "a7108870b8a40a2a51890f62b28dc43279df3cbcd65af889964de6769bd41eb9"
+    },
+    {
+      "file": "evidence/运行记录/2525af9e595043d58d19ad2de9997843-start.html",
+      "sha256": "47dee44b73693493e6de0cd87f06ca4e9e78db6b891844a34a70be7e5b3a7023"
+    },
+    {
+      "file": "evidence/运行记录/2525af9e595043d58d19ad2de9997843-start.json",
+      "sha256": "b5cb50f43bf27e990c6a2e361efeb75be777fff5cb526ce1f136e07b50103851"
+    },
+    {
+      "file": "evidence/运行记录/2655e5023cf94779b1801c857e60218d-probe-01.html",
+      "sha256": "02930e3ae465f24dee173385708668ab70db7cee271cb73f7c46e86883f5c5bc"
+    },
+    {
+      "file": "evidence/运行记录/2655e5023cf94779b1801c857e60218d-probe-01.json",
+      "sha256": "6a1898eadd82346cdc8c32a0e9ba5d28c542f71dc162cb6559be4600a23620e3"
+    },
+    {
+      "file": "evidence/运行记录/2929a2d632094ef485bb36c408da1f49-probe-05.html",
+      "sha256": "79741e80f8a611497f64a88f236eacf2f9e78c20b8be2d57e2c56c2497b419b0"
+    },
+    {
+      "file": "evidence/运行记录/2929a2d632094ef485bb36c408da1f49-probe-05.json",
+      "sha256": "8d832191df9c47e3e6b71d4f19f5487102ab00fae10a71f0219ad44e6c66034f"
+    },
+    {
+      "file": "evidence/运行记录/89536e4ffe8d4d7aa7338777a865cb62-retrieval.html",
+      "sha256": "c70eb4857cb5dcb79548dcb32307ecebbcfdf4f1ae07b780b5ca2d0716c29912"
+    },
+    {
+      "file": "evidence/运行记录/89536e4ffe8d4d7aa7338777a865cb62-retrieval.json",
+      "sha256": "ec42193df435340a85455362df1021d5c0d313e817fd56c6fbb586354b8c30d6"
+    },
+    {
+      "file": "evidence/运行记录/8d1b6c5325a64073847b3a3938dc64d8-probe-block-01-recovered.html",
+      "sha256": "2cd77e6056b6bd7ac408cf4fedc07bf35ad834b8a992dac555512ce3107e73a3"
+    },
+    {
+      "file": "evidence/运行记录/8d1b6c5325a64073847b3a3938dc64d8-probe-block-01-recovered.json",
+      "sha256": "ce2eef8ef0ebea18b1293cdcffc8134b5b4186f24c5f5b5a4cd536362c62d2a1"
+    },
+    {
+      "file": "evidence/运行记录/a08711e90e044bd8b5718f5c8f95a368-baseline-lineage-final.html",
+      "sha256": "1050c65d956c2c752213e552ee685969f6685093895da38fd336ce315225a4ce"
+    },
+    {
+      "file": "evidence/运行记录/a08711e90e044bd8b5718f5c8f95a368-baseline-lineage-final.json",
+      "sha256": "6271443c5ba01f5f6783135b20796de74e40fa5b794e71d68ca84b220142c283"
+    },
+    {
+      "file": "evidence/运行记录/b178e32fa7214e26bda24707ad4af6dd-probe-06.html",
+      "sha256": "5b210206d5ef630c63d4ff80ba4c06194390335e51bc35afe48c8deb60dd2b59"
+    },
+    {
+      "file": "evidence/运行记录/b178e32fa7214e26bda24707ad4af6dd-probe-06.json",
+      "sha256": "f88f94c9c3bd9f29a4ab681c15ebf7da0d096e6a0fff5bea035ec55193eef31c"
+    },
+    {
+      "file": "evidence/运行记录/b4ed1326e6c843028a7a17a11e84f617-query-failure-synonym.html",
+      "sha256": "1a7d5b7cc767ea0a7d6c543b073e87691e207ee296df92df2a2bd11fff0df8f6"
+    },
+    {
+      "file": "evidence/运行记录/b4ed1326e6c843028a7a17a11e84f617-query-failure-synonym.json",
+      "sha256": "7241d6fc1cefe6336a70ab0fb0c90d0d38a3cb7e40f93b289087920c8dcf6ae8"
+    },
+    {
+      "file": "evidence/运行记录/ba2e9027a6ed4021ba417d2fe7d1a56c-knowledge-manifest.html",
+      "sha256": "7ad3cb5fd1654b9816fce6fa501342182efdd8bdf338adcadc0d64f04d96623d"
+    },
+    {
+      "file": "evidence/运行记录/ba2e9027a6ed4021ba417d2fe7d1a56c-knowledge-manifest.json",
+      "sha256": "df2338e99949789f93c5bc27ae53b0c413e4d1a62a91d6b782f106703a223bbd"
+    },
+    {
+      "file": "evidence/运行记录/ca24f9acf82f49e5b1c9d5a749f3684e-retrieval.html",
+      "sha256": "429f97bf54bf965f1c2d0c2474168724c31bbbda59089598ca2087a51d809581"
+    },
+    {
+      "file": "evidence/运行记录/ca24f9acf82f49e5b1c9d5a749f3684e-retrieval.json",
+      "sha256": "8f60644defbf51cea475c453f2b79b5885524f9b73d4cd7caabfe0f708d5b8be"
+    },
+    {
+      "file": "evidence/运行记录/da32b59020f04c16a7a6c1b9953d4b70-knowledge-index.html",
+      "sha256": "a7a507502513b51e1948fa1921a170f184a7da27c3dec2bdb8469fd965cc733d"
+    },
+    {
+      "file": "evidence/运行记录/da32b59020f04c16a7a6c1b9953d4b70-knowledge-index.json",
+      "sha256": "026219b65e6e7d6fe371b610173bb38d0635e34cfb2a85d744afca326b27d2cd"
+    },
+    {
+      "file": "evidence/运行记录/de8f19532f4d4f11a57e7cadec1908bf-index-summary.html",
+      "sha256": "fd7ae8c0e227ddf31edb936a4eed64598ec84e80b2e4bbe45ea546784035045b"
+    },
+    {
+      "file": "evidence/运行记录/de8f19532f4d4f11a57e7cadec1908bf-index-summary.json",
+      "sha256": "238750157a5f8bfa2391fc3dc408644f020c1f55c8e62869155db093dd97ecab"
+    },
+    {
+      "file": "evidence/运行记录/f3dae33580a34426b44a24b4e4493cb5-final.html",
+      "sha256": "96ccf655a52c5c8888baba3c15c37c12e4ebee949acc665ec003dbfd3ac268a6"
+    },
+    {
+      "file": "evidence/运行记录/f3dae33580a34426b44a24b4e4493cb5-final.json",
+      "sha256": "0e21c99a372116202256ef031799ffcbed2617eba3a798b2b01bc9d13d1b1d78"
+    },
+    {
+      "file": "evidence/运行记录/f503457c493e4ae99ddcee0f7afb1333-query-success.html",
+      "sha256": "0873744897106fa4fc7cdb96caed84bd1bd5006da18e9d6c0aa116593e314e52"
+    },
+    {
+      "file": "evidence/运行记录/f503457c493e4ae99ddcee0f7afb1333-query-success.json",
+      "sha256": "aab49c329b192874111e075938a59d8a68a1536b53601facb5ccf9af90ad039d"
+    },
+    {
+      "file": "evidence/运行记录/f639a893ac114e979e88775407d66cfa-probe-04.html",
+      "sha256": "35e3f1f809a86e2535f792fc7d6e593d3d0e0cadc9e757817a1157970493cc68"
+    },
+    {
+      "file": "evidence/运行记录/f639a893ac114e979e88775407d66cfa-probe-04.json",
+      "sha256": "8ee01322b5f24a796ed5415b83b62854f4d9f857693be455366ad7c3863c4613"
+    },
+    {
+      "file": "evidence/运行记录/fb67ae828717478aa36695f9b3d8e4db-probe-02.html",
+      "sha256": "4de251516b57627cc7e328b2dd22b0a6801951b8952772aad5edab5e01a4b9db"
+    },
+    {
+      "file": "evidence/运行记录/fb67ae828717478aa36695f9b3d8e4db-probe-02.json",
+      "sha256": "feb69a8edfcd8140d547e8bf74ec6cfda3ad98a7e2657c82e5df880f882a90e6"
+    },
+    {
+      "file": "文件说明.txt",
+      "sha256": "c415c844cb51e4a4278ee4abac23ef9432d4be3578a99fc6b4048a6fbef5136d"
+    }
+  ],
+  "runs": [
+    {
+      "file": "evidence/运行记录/078c99ca1cac41daaaec7f47072a458c-probe-03.json",
+      "sha256": "9c2e02770071c3e6f8039bf06c0855ed8f86dd7650899b51a9b020014e3f63ee",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "078c99ca1cac41daaaec7f47072a458c",
+        "captured_at": "2026-11-28T12:58:05.859145+00:00",
+        "stage": "probe-03"
+      }
+    },
+    {
+      "file": "evidence/运行记录/21640778c27f485cb61311936e3c957b-stale-index-failure-recovered.json",
+      "sha256": "a7108870b8a40a2a51890f62b28dc43279df3cbcd65af889964de6769bd41eb9",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "21640778c27f485cb61311936e3c957b",
+        "captured_at": "2026-11-28T12:59:41.541807+00:00",
+        "stage": "stale-index-failure-recovered"
+      }
+    },
+    {
+      "file": "evidence/运行记录/2655e5023cf94779b1801c857e60218d-probe-01.json",
+      "sha256": "6a1898eadd82346cdc8c32a0e9ba5d28c542f71dc162cb6559be4600a23620e3",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "2655e5023cf94779b1801c857e60218d",
+        "captured_at": "2026-11-28T12:57:52.615955+00:00",
+        "stage": "probe-01"
+      }
+    },
+    {
+      "file": "evidence/运行记录/2929a2d632094ef485bb36c408da1f49-probe-05.json",
+      "sha256": "8d832191df9c47e3e6b71d4f19f5487102ab00fae10a71f0219ad44e6c66034f",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "2929a2d632094ef485bb36c408da1f49",
+        "captured_at": "2026-11-28T12:58:11.855285+00:00",
+        "stage": "probe-05"
+      }
+    },
+    {
+      "file": "evidence/运行记录/89536e4ffe8d4d7aa7338777a865cb62-retrieval.json",
+      "sha256": "ec42193df435340a85455362df1021d5c0d313e817fd56c6fbb586354b8c30d6",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "89536e4ffe8d4d7aa7338777a865cb62",
+        "captured_at": "2026-11-28T12:58:00.199909+00:00",
+        "stage": "retrieval"
+      }
+    },
+    {
+      "file": "evidence/运行记录/8d1b6c5325a64073847b3a3938dc64d8-probe-block-01-recovered.json",
+      "sha256": "ce2eef8ef0ebea18b1293cdcffc8134b5b4186f24c5f5b5a4cd536362c62d2a1",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "8d1b6c5325a64073847b3a3938dc64d8",
+        "captured_at": "2026-11-28T12:58:50.695798+00:00",
+        "stage": "probe-block-01-recovered"
+      }
+    },
+    {
+      "file": "evidence/运行记录/a08711e90e044bd8b5718f5c8f95a368-baseline-lineage-final.json",
+      "sha256": "6271443c5ba01f5f6783135b20796de74e40fa5b794e71d68ca84b220142c283",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "a08711e90e044bd8b5718f5c8f95a368",
+        "captured_at": "2026-11-28T13:00:37.582987+00:00",
+        "stage": "baseline-lineage-final"
+      }
+    },
+    {
+      "file": "evidence/运行记录/b178e32fa7214e26bda24707ad4af6dd-probe-06.json",
+      "sha256": "f88f94c9c3bd9f29a4ab681c15ebf7da0d096e6a0fff5bea035ec55193eef31c",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "b178e32fa7214e26bda24707ad4af6dd",
+        "captured_at": "2026-11-28T12:58:15.375199+00:00",
+        "stage": "probe-06"
+      }
+    },
+    {
+      "file": "evidence/运行记录/b4ed1326e6c843028a7a17a11e84f617-query-failure-synonym.json",
+      "sha256": "7241d6fc1cefe6336a70ab0fb0c90d0d38a3cb7e40f93b289087920c8dcf6ae8",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "b4ed1326e6c843028a7a17a11e84f617",
+        "captured_at": "2026-11-28T12:59:30.361828+00:00",
+        "stage": "query-failure-synonym"
+      }
+    },
+    {
+      "file": "evidence/运行记录/ba2e9027a6ed4021ba417d2fe7d1a56c-knowledge-manifest.json",
+      "sha256": "df2338e99949789f93c5bc27ae53b0c413e4d1a62a91d6b782f106703a223bbd",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "ba2e9027a6ed4021ba417d2fe7d1a56c",
+        "captured_at": "2026-11-28T13:00:15.399842+00:00",
+        "stage": "knowledge-manifest"
+      }
+    },
+    {
+      "file": "evidence/运行记录/ca24f9acf82f49e5b1c9d5a749f3684e-retrieval.json",
+      "sha256": "8f60644defbf51cea475c453f2b79b5885524f9b73d4cd7caabfe0f708d5b8be",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "ca24f9acf82f49e5b1c9d5a749f3684e",
+        "captured_at": "2026-11-28T12:58:35.400798+00:00",
+        "stage": "retrieval"
+      }
+    },
+    {
+      "file": "evidence/运行记录/da32b59020f04c16a7a6c1b9953d4b70-knowledge-index.json",
+      "sha256": "026219b65e6e7d6fe371b610173bb38d0635e34cfb2a85d744afca326b27d2cd",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "da32b59020f04c16a7a6c1b9953d4b70",
+        "captured_at": "2026-11-28T13:06:28.984305+00:00",
+        "stage": "knowledge-index"
+      }
+    },
+    {
+      "file": "evidence/运行记录/de8f19532f4d4f11a57e7cadec1908bf-index-summary.json",
+      "sha256": "238750157a5f8bfa2391fc3dc408644f020c1f55c8e62869155db093dd97ecab",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "de8f19532f4d4f11a57e7cadec1908bf",
+        "captured_at": "2026-11-28T13:01:30.531611+00:00",
+        "stage": "index-summary"
+      }
+    },
+    {
+      "file": "evidence/运行记录/f503457c493e4ae99ddcee0f7afb1333-query-success.json",
+      "sha256": "aab49c329b192874111e075938a59d8a68a1536b53601facb5ccf9af90ad039d",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "f503457c493e4ae99ddcee0f7afb1333",
+        "captured_at": "2026-11-28T12:59:02.499938+00:00",
+        "stage": "query-success"
+      }
+    },
+    {
+      "file": "evidence/运行记录/f639a893ac114e979e88775407d66cfa-probe-04.json",
+      "sha256": "8ee01322b5f24a796ed5415b83b62854f4d9f857693be455366ad7c3863c4613",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "f639a893ac114e979e88775407d66cfa",
+        "captured_at": "2026-11-28T12:58:09.360014+00:00",
+        "stage": "probe-04"
+      }
+    },
+    {
+      "file": "evidence/运行记录/fb67ae828717478aa36695f9b3d8e4db-probe-02.json",
+      "sha256": "feb69a8edfcd8140d547e8bf74ec6cfda3ad98a7e2657c82e5df880f882a90e6",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "05",
+        "run_id": "fb67ae828717478aa36695f9b3d8e4db",
+        "captured_at": "2026-11-28T12:58:03.222589+00:00",
+        "stage": "probe-02"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/截图/01-environment.png",
+      "sha256": "f3236febb432efd6545facbd643bf63276a72d17a6389eaa75304a8f7dd013c5"
+    },
+    {
+      "file": "evidence/截图/02-version-selection.png",
+      "sha256": "cc1311cc89951544561742b3c21f0aea3c2c07553bd25c70981ca95c5ff68320"
+    },
+    {
+      "file": "evidence/截图/03-index-summary.png",
+      "sha256": "221d2887a22597090c1593d4d4fca6d62df303573bc80d08ecf185a6aa0ee96e"
+    },
+    {
+      "file": "evidence/截图/04-chunk-offsets.png",
+      "sha256": "8173f98580a5689369248d5785bab96528ff5bcb8761963dfe3dc63cae374bd3"
+    },
+    {
+      "file": "evidence/截图/05-permission-baseline.png",
+      "sha256": "74386597b4350ccd9e1cbdbf3a961237c4cf93a4b5f88d025d68400588f7f988"
+    },
+    {
+      "file": "evidence/截图/06-fail-closed.png",
+      "sha256": "eb8db60da264383dc174d82ed52645ec053aeecaa4ebe1ea48cc1b83122d71d3"
+    },
+    {
+      "file": "evidence/截图/07-query-success.png",
+      "sha256": "cedd9c42e8c667cfd8bdcfe0061302afc4770610a989c19d474e588b437d478c"
+    },
+    {
+      "file": "evidence/截图/08-query-synonym-failure.png",
+      "sha256": "7cd319f7bf5cc9821a66d1de0168192331756513d12dd1b8861173520a566d6d"
+    },
+    {
+      "file": "evidence/截图/09-stale-index-recovery.png",
+      "sha256": "857b00a56e688e8a07387f3b8e181d50bf3d956282de4528fd6fc53bd22b3967"
+    },
+    {
+      "file": "evidence/截图/10-final-identity.png",
+      "sha256": "e944f53ce8cb0eb85c07a5e50aa478e2911a4005b6b14665c95b50b3cfaef61f"
+    }
+  ],
+  "status": "pending_teacher_screenshot_review",
+  "note": "提交清单仅用于材料预检查，须经授课老师逐张复核后方可验收。"
+}

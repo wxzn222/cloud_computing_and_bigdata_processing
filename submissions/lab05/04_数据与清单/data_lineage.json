@@ -1,0 +1,17 @@
+{
+  "student_id": "2410311411",
+  "experiment_id": "05",
+  "source_file": "data/raw/documents.jsonl",
+  "source_sha256": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+  "stats_file": "data/gold/realtime_service.json",
+  "stats_sha256": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+  "source_rows": 16,
+  "active_documents": 13,
+  "chunks": 13,
+  "chunk_size": 160,
+  "chunk_overlap": 32,
+  "model_id": "character-bigram-tfidf",
+  "model_revision": "coursekit-v1",
+  "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+  "index_sha256": "965538cd2da445f0b6869227c9b72ed51f3b475c6fcb591d497f9eefb06c8858"
+}

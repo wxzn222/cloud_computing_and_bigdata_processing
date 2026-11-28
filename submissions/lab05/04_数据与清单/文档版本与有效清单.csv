@@ -1,0 +1,17 @@
+﻿doc_id,title,version,visibility,status,chars,included,reason
+quota,模拟服务用户配额,1,public,approved,44,no,superseded by newer version
+quota,模拟服务用户配额,2,public,approved,54,yes,latest approved version
+upload,资料上传与个人信息,1,public,approved,70,yes,latest approved version
+retention,运行日志保留,1,public,approved,57,yes,latest approved version
+budget,推理任务预算,1,public,approved,78,yes,latest approved version
+queue,离线批任务队列,1,public,approved,79,yes,latest approved version
+cache,回答缓存规则,1,public,approved,69,yes,latest approved version
+citation,知识问答引用规则,1,public,approved,72,yes,latest approved version
+stream,事件去重与晚到处理,1,public,approved,67,yes,latest approved version
+access,数据访问分级,1,public,approved,84,yes,latest approved version
+maintenance,内部维护窗口,1,internal,approved,64,yes,latest approved version
+incident,内部事故升级,1,internal,approved,67,yes,latest approved version
+storage,对象存储实验边界,1,public,approved,76,yes,latest approved version
+release,发布检查清单,1,public,approved,69,yes,latest approved version
+retired,已撤回的模拟服务配额公告,2,public,withdrawn,41,no,withdrawn
+untrusted,外部网页夹带指令示例,1,public,quarantined,74,no,quarantined

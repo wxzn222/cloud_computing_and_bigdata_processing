@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "8d1b6c5325a64073847b3a3938dc64d8",
+    "captured_at": "2026-11-28T12:58:50.695798+00:00",
+    "stage": "probe-block-01-recovered"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab05\\02_代码与改动\\evidence_probe_fail_closed.py"
+  ],
+  "exit_code": 0,
+  "stdout": "positive_public= ['cache', 'upload', 'access', 'budget', 'citation']\npositive_internal= ['maintenance', 'incident', 'access', 'cache', 'budget', 'citation', 'queue', 'quota', 'release', 'retention', 'storage', 'stream', 'upload']\nunknown_visibility_internal= ['incident', 'access', 'cache', 'budget', 'citation', 'queue', 'quota', 'release', 'retention', 'storage', 'stream', 'upload']\nunknown_visibility_public= ['access', 'cache', 'budget', 'citation', 'queue', 'quota', 'release', 'retention', 'storage', 'stream', 'upload']\n",
+  "stderr": ""
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "f503457c493e4ae99ddcee0f7afb1333",
+    "captured_at": "2026-11-28T12:59:02.499938+00:00",
+    "stage": "query-success"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import search; q='每周算力配额是多少分钟？'; print([(h['doc_id'],h['version'],h['chunk_id'],round(h['score'],6)) for h in search(q,role='public',k=3,method='tfidf')])"
+  ],
+  "exit_code": 0,
+  "stdout": "[('quota', 2, 'quota@v2:0-54', 0.442979), ('access', 1, 'access@v1:0-84', 0.0), ('budget', 1, 'budget@v1:0-78', 0.0)]\n",
+  "stderr": ""
+}

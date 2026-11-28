@@ -1,0 +1,13 @@
+实验五故障与恢复记录
+
+运行 run_id：21640778c27f485cb61311936e3c957b
+
+1. 在 TemporaryDirectory 中复制 data/raw/documents.jsonl，并构建临时索引。
+2. 只向临时源文件追加一个换行，再调用 validate_index。
+3. 校验抛出 StaleIndexError：源文档已变化，旧索引拒绝服务；重新运行 lab05。
+4. 使用同一临时源文件重新 build_index，索引重建成功。
+5. 旧 index_version：e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb
+6. 新 index_version：0cd03d8368f404ccb7fb9cce0282f2a7f7b19e081c69f4fe42d8c54f91aa25e3
+7. version_changed=True，source_sha256_changed=True。
+
+即使语义没有变化，只增加一个空行也会改变文件字节和 SHA-256。当前策略采用保守的字节级身份校验，因此旧索引不能继续服务。正确恢复方式是重新构建索引；不能手改 manifest 中的哈希绕过校验。

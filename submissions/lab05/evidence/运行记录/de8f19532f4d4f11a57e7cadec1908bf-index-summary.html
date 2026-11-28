@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311411 · 实验/项目 05</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311411 · 实验/项目 05</strong><small>run_id: de8f19532f4d4f11a57e7cadec1908bf · 2026-11-28T13:01:30.531611+00:00 · index-summary</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。该标识用于证据关联；原创性还须结合代码差异和现场验收。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311411&quot;,
+    &quot;experiment_id&quot;: &quot;05&quot;,
+    &quot;run_id&quot;: &quot;de8f19532f4d4f11a57e7cadec1908bf&quot;,
+    &quot;captured_at&quot;: &quot;2026-11-28T13:01:30.531611+00:00&quot;,
+    &quot;stage&quot;: &quot;index-summary&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [],
+  &quot;command&quot;: [
+    &quot;.\\.venv\\Scripts\\python.exe&quot;,
+    &quot;-c&quot;,
+    &quot;import json; d=json.load(open(&#x27;outputs/lab05/retrieval.json&#x27;,encoding=&#x27;utf-8&#x27;)); print(&#x27;mode=&#x27;,d[&#x27;mode&#x27;]); print(&#x27;model=&#x27;,d[&#x27;model_id&#x27;],d[&#x27;model_revision&#x27;]); print(&#x27;source_rows=&#x27;,d[&#x27;source_rows&#x27;],&#x27;active_documents=&#x27;,d[&#x27;active_documents&#x27;],&#x27;chunks=&#x27;,d[&#x27;chunks&#x27;]); print(&#x27;index_version=&#x27;,d[&#x27;index_version&#x27;]); print(&#x27;data_version=&#x27;,d[&#x27;data_version&#x27;]); print(&#x27;tfidf_top3=&#x27;,[(h[&#x27;doc_id&#x27;],h[&#x27;chunk_id&#x27;],round(h[&#x27;score&#x27;],6)) for h in d[&#x27;comparison&#x27;][&#x27;tfidf&#x27;]]); print(&#x27;bm25_top3=&#x27;,[(h[&#x27;doc_id&#x27;],round(h[&#x27;score&#x27;],6)) for h in d[&#x27;comparison&#x27;][&#x27;bm25&#x27;]]); print(&#x27;rrf_top3=&#x27;,[(h[&#x27;doc_id&#x27;],round(h[&#x27;score&#x27;],6)) for h in d[&#x27;comparison&#x27;][&#x27;hybrid&#x27;]])&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;mode= lexical\nmodel= character-bigram-tfidf coursekit-v1\nsource_rows= 16 active_documents= 13 chunks= 13\nindex_version= e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\ndata_version= 386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\ntfidf_top3= [(&#x27;cache&#x27;, &#x27;cache@v1:0-69&#x27;, 0.332905), (&#x27;upload&#x27;, &#x27;upload@v1:0-70&#x27;, 0.151696), (&#x27;access&#x27;, &#x27;access@v1:0-84&#x27;, 0.0)]\nbm25_top3= [(&#x27;cache&#x27;, 7.075022), (&#x27;upload&#x27;, 4.387245), (&#x27;access&#x27;, 0.0)]\nrrf_top3= [(&#x27;cache&#x27;, 0.032787), (&#x27;upload&#x27;, 0.032258), (&#x27;access&#x27;, 0.031746)]\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

@@ -1,0 +1,17 @@
+diff --git a/coursekit/intelligence.py b/coursekit/intelligence.py
+index 97bec1b..57615cf 100644
+--- a/coursekit/intelligence.py
++++ b/coursekit/intelligence.py
+@@ -263,7 +263,11 @@ def search(question: str, role: str = "public", k: int = DEFAULT_K, method: str
+         raise ValueError("Unknown retrieval method")
+     index = load_index() if index is None else index
+     # Filter BEFORE ranking, so private hits cannot occupy public top-k or reach the generator.
+-    allowed = [i for i, c in enumerate(index["chunks"]) if role == "internal" or c["visibility"] == "public"]
++    allowed = [
++        i for i, c in enumerate(index["chunks"])
++        if c.get("visibility") in {"public", "internal"}
++        and (role == "internal" or c["visibility"] == "public")
++    ]
+     if not allowed:
+         return []
+     query_counts = Counter(terms(question))

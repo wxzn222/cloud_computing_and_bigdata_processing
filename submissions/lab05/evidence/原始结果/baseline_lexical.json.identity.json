@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab05/baseline_lexical.json",
+  "sha256": "d0ee75d9df10f1354d41e0175f3a4d71df5b4ff575e1b19c2302db47ad32af75",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "a08711e90e044bd8b5718f5c8f95a368",
+    "captured_at": "2026-11-28T13:00:37.582987+00:00",
+    "stage": "baseline-lineage-final"
+  }
+}

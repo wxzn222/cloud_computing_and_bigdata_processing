@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "05",
+    "run_id": "2655e5023cf94779b1801c857e60218d",
+    "captured_at": "2026-11-28T12:57:52.615955+00:00",
+    "stage": "probe-01"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import sys; print(sys.version); print(sys.executable)"
+  ],
+  "exit_code": 0,
+  "stdout": "3.12.13 (main, May 10 2026, 19:35:37) [MSC v.1944 64 bit (AMD64)]\nD:\\云计算与大数据处理\\reference-BDP\\.venv\\Scripts\\python.exe\n",
+  "stderr": ""
+}
