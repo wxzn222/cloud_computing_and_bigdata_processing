@@ -328,6 +328,8 @@ add_table(['用途', 'run_id', '截图'], [
     ['最终身份', 'f3dae33580a34426b44a24b4e4493cb5', '10-final-identity.png'],
 ], widths=[1.35, 2.7, 2.15], font_size=7.7)
 para('主检索运行 ca24f9acf82f49e5b1c9d5a749f3684e 的检索 JSON 为 03_业务结果/retrieval.json；改动前基线为 evidence/原始结果/baseline_lexical.json，并附原生身份旁证。代码改动见 02_代码与改动/changes.diff。所有评分截图均在 Chrome 中打开原生证据 HTML 后取得，保留学号 2410311411、实验/项目号 05、run_id 和真实结果。', first_line=False)
+para('本报告已内嵌全部有效评分截图、关键代码差异、查询结果和故障恢复输出，提交时仅需这一份报告，无需另附提交文件夹或压缩包。', first_line=False)
+image_with_caption('10-final-identity.png', '图 10  实验五最终身份（学号、实验号 05 与 run_id 同屏）', width=3.85)
 
 heading('十二、代码仓库', 1)
 para('实验一至实验五的报告、代码、业务结果、运行 JSON/HTML 与截图已汇总到以下仓库：', first_line=False)
