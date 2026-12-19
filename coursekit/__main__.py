@@ -40,7 +40,8 @@ def main():
     manifest = sub.add_parser('submission-manifest')
     manifest.add_argument('--lab', required=True)
     manifest.add_argument('--directory', required=True)
-    manifest.add_argument('--report', required=True)
+    manifest.add_argument('--report', '--readme', dest='report', required=True,
+                          help='Relative path to the lab report or project README')
     check = sub.add_parser('submission-check', help='Student precheck; valid submissions remain pending teacher review')
     check.add_argument('--directory', required=True)
     check.add_argument('--student-id', required=True, help='Expected student ID for the precheck')

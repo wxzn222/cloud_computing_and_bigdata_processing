@@ -118,10 +118,11 @@ def _image(path):
 
 def _validate_content(root, files, report, student, lab):
     report_path = _inside(root, report)
+    label = '项目说明' if lab == '99' else '报告'
     if report_path.suffix.lower() not in {'.md', '.pdf'}:
-        raise ValueError('报告须为Markdown或PDF。')
+        raise ValueError(f'{label}须为Markdown或PDF。')
     if report_path.suffix.lower() == '.md' and student not in report_path.read_text(encoding='utf-8-sig'):
-        raise common.IdentityError('报告正文缺少本人学号。')
+        raise common.IdentityError(f'{label}正文缺少本人学号。')
     runs, screenshots = [], []
     for item in files:
         path = _inside(root, item['file'])
@@ -202,8 +203,9 @@ def check_submission(directory, student_id):
     runs, screenshots = _validate_content(root, actual_files, report['file'], student, meta['experiment_id'])
     if runs != manifest.get('runs') or screenshots != manifest.get('screenshots'):
         raise ValueError('运行记录或截图清单不符。')
+    label = '项目说明' if meta['experiment_id'] == '99' else '报告'
     result = {'student_id': student, 'experiment_id': meta['experiment_id'],
               'manifest_sha256': common.sha256(target), 'passed': False,
               'status': 'pending_teacher_screenshot_review',
-              'scope': '学生预检查仅核对证据结构、声明身份和完整性；截图、报告身份及真实结果须教师人工复核。'}
+              'scope': f'学生预检查仅核对证据结构、声明身份和完整性。截图、{label}身份及真实结果须教师人工复核。'}
     return result

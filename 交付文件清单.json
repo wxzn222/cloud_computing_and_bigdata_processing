@@ -16,8 +16,8 @@
   },
   {
     "file": "00. 课程导论与准备/课程导论.md",
-    "bytes": 27446,
-    "sha256": "8196f1636272ad8d69b3da944a9f8c961b2ed9d85876e4b95a185bbc62bb77e7"
+    "bytes": 27776,
+    "sha256": "1fcf720fd2f3f5d5d0cf4bb0b5d134c91bdcd79ca2f9a33bc4c52909b20e8173"
   },
   {
     "file": "01. 云端数据接口与可复现环境/实验手册.md",
@@ -185,14 +185,44 @@
     "sha256": "85617d2c1d7f5fefd5ae724f928b2178d35cbebf57f2353787579de6054e6ad8"
   },
   {
+    "file": "99. 课程大作业/README.md",
+    "bytes": 3781,
+    "sha256": "093d374ea8fdc9bc19abfa6ec15ace7494172711bb88cafb7585df315481436b"
+  },
+  {
+    "file": "99. 课程大作业/提交与评分标准.md",
+    "bytes": 4652,
+    "sha256": "d0c06a61fc27d86cddf0886985e1d1f63399fd095bdac20e426d9b2b510e777c"
+  },
+  {
+    "file": "99. 课程大作业/课程大作业99_任务单.pdf",
+    "bytes": 185706,
+    "sha256": "1982fd2db0a930e0b522d59a3a1dca3e11cee9113526cf3a2b1a79eddb40e5af"
+  },
+  {
+    "file": "99. 课程大作业/课程大作业99_学生包.zip",
+    "bytes": 232125,
+    "sha256": "379d0796d49a395c75c5b702513cabfd94230f4cc0165c740595c7a58d7be565"
+  },
+  {
+    "file": "99. 课程大作业/附件/README示例.md",
+    "bytes": 824,
+    "sha256": "264c2a89865ee5f78bd8444f97e09b17b731df896e11845c8601bca2a5e52c1a"
+  },
+  {
+    "file": "99. 课程大作业/附件/生成样例日志.py",
+    "bytes": 2243,
+    "sha256": "eed85cdca690666147cf6e69280bc8272ac98963d0dc5474450fe1b52ac9baae"
+  },
+  {
     "file": "Dockerfile",
     "bytes": 344,
     "sha256": "a0ca8ce1ef2384a24f2c42d4e5146d713c4994a4f565bb202a5773db632d8168"
   },
   {
     "file": "README.md",
-    "bytes": 8039,
-    "sha256": "c5cbb6f51a0d54a2bc3738e7bf30d35ec19bc6986dc091b4f0364df8c97da8eb"
+    "bytes": 9001,
+    "sha256": "9f9b5f9e6d716114eea613fa9163e0ccbaf11b3b544aaaab92d6a941d5dc0b44"
   },
   {
     "file": "compose.yaml",
@@ -206,8 +236,8 @@
   },
   {
     "file": "coursekit/__main__.py",
-    "bytes": 5138,
-    "sha256": "95db9b04ea497fd968ee6d18fa4e7a4a3061506f1b5401160e2f4bb00d3c2dff"
+    "bytes": 5249,
+    "sha256": "fff5a9c740fc3ebb198eed8fca57c441d29306311f16d79c1ec57271cc707fbc"
   },
   {
     "file": "coursekit/artifact_identity.py",
@@ -216,8 +246,8 @@
   },
   {
     "file": "coursekit/common.py",
-    "bytes": 8649,
-    "sha256": "47f00ce51a514fa45e62cc8bb47e1f5bf66405dda4a313b9d9c8f287e1abcfee"
+    "bytes": 8855,
+    "sha256": "a03b77ed11ab5066a7245112bfaf63f6fd08ec65bcfbc6b3a37b3c8296f8f931"
   },
   {
     "file": "coursekit/download_policy.py",
@@ -226,8 +256,8 @@
   },
   {
     "file": "coursekit/evidence.py",
-    "bytes": 10556,
-    "sha256": "0a0129ff174e17ab24e82cb11bfa60c7dd2ce69d000146fc958216cb2f0cdc5d"
+    "bytes": 10692,
+    "sha256": "61ed713c7ea3b536b2d4714aeac5c98466a9c23604489df26c0dc7039e82210d"
   },
   {
     "file": "coursekit/governance.py",
@@ -256,18 +286,18 @@
   },
   {
     "file": "docs/Windows环境准备.md",
-    "bytes": 17621,
-    "sha256": "8113b1f21ad37158c7fa7e4d2dc3451a33919cb00e34203c2f0f57560cdf5479"
+    "bytes": 17758,
+    "sha256": "34e3894612b45b6eb307088cec74d9137953c682d5bf0680658135d6d94012d1"
   },
   {
     "file": "docs/学号与提交验收.md",
-    "bytes": 12473,
-    "sha256": "94881d1f9b8b61f1beddb35d8f0c1346489e4f5dc2f8098cefe536d9f9fc4ffb"
+    "bytes": 12860,
+    "sha256": "3fd5f80be48bcd2cf0ff571240491231f0b23a761b53f656d3918b31c0d7e8c8"
   },
   {
     "file": "docs/运行包接口说明.md",
-    "bytes": 9387,
-    "sha256": "100e230ca3e4eec5df0c4840861febd958885c0242fd8a8fe6cde10c3dd9cab7"
+    "bytes": 9679,
+    "sha256": "1a2291af0cc600b13325b046671e9ffc2acd2f0d766aedbf4a24307e41160404"
   },
   {
     "file": "requirements-models.lock.txt",
@@ -311,8 +341,8 @@
   },
   {
     "file": "tests/test_evidence.py",
-    "bytes": 18775,
-    "sha256": "b579edb47a49f3b3094a05e6c875c33662bd71fa38970fbed33b2e76a94d8c93"
+    "bytes": 20242,
+    "sha256": "b84e5de89719b0fa5a972acf6568cec918f5f4b0d21be88804b432c65b482a5a"
   },
   {
     "file": "tests/test_governance.py",
