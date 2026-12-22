@@ -9,6 +9,8 @@ from contextlib import closing
 from datetime import datetime, timezone
 from pathlib import Path
 
+import pyarrow.parquet as pq
+
 from .common import (DATA, OUT, emit, read_evidence, read_json, require_identity,
                      sha256, verify_evidence, write_json)
 from .intelligence import SOURCE, INDEX, QUESTIONS, StaleIndexError, answer, build_index, load_index, read_jsonl, search, validate_index
@@ -150,6 +152,33 @@ def validate_http_evidence(report, index=None):
             'student_id': student_id, 'service_experiment_id': service_lab,
             'index_version': index['index_version'], 'source_sha256': index['source_sha256'], 'stats_sha256': stats_hash}
 
+def silver_lineage_check():
+    manifest_path = DATA / 'manifests/silver.json'
+    parquet_path = DATA / 'silver/events.parquet'
+    latest_path = DATA / 'state/latest.json'
+    manifest = read_json(manifest_path)
+    latest = read_json(latest_path)
+    require_check(parquet_path.is_file(), 'Silver Parquet is missing')
+    actual_sha256 = sha256(parquet_path)
+    actual_rows = pq.read_metadata(parquet_path).num_rows
+    manifest_sha256 = manifest.get('silver_sha256')
+    manifest_rows = manifest.get('rows')
+    require_check(isinstance(manifest_sha256, str) and actual_sha256 == manifest_sha256,
+                  'Silver Parquet SHA256 differs from silver manifest')
+    require_check(type(manifest_rows) is int and actual_rows == manifest_rows,
+                  'Silver Parquet row count differs from silver manifest')
+    require_check(latest.get('source_sha256') == manifest_sha256,
+                  'Lab04 latest source_sha256 differs from silver manifest')
+    return {
+        'actual_sha256': actual_sha256,
+        'manifest_silver_sha256': manifest_sha256,
+        'latest_source_sha256': latest.get('source_sha256'),
+        'actual_rows': actual_rows,
+        'manifest_rows': manifest_rows,
+        'latest_run_id': latest.get('run_id'),
+        'scope': 'Verify Silver Parquet bytes, row count, and Lab04 database lineage.',
+    }
+
 
 def lab08() -> dict:
     require_identity()
@@ -236,7 +265,7 @@ def lab08() -> dict:
     for name, operation in [("identity_evidence", identity_evidence_check), ("artifact_integrity", manifest_check), ("permission_boundary", permission_check),
                             ("injection_quarantine", injection_check), ("version_and_cache", version_check),
                             ("replay_and_rollback", validate_replay_state), ("frozen_test_evaluation", evaluation_check),
-                            ("http_service_evidence", service_check)]:
+                            ("http_service_evidence", service_check), ("silver_lineage", silver_lineage_check)]:
         check(name, operation)
     passed = all(row["passed"] for row in checks)
     report = {"created_at": datetime.now(timezone.utc).isoformat(), "release_ready": passed, "serving_generator": "extractive",

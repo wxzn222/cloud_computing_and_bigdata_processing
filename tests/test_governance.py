@@ -4,6 +4,8 @@ import sqlite3
 from pathlib import Path
 
 import pytest
+import pyarrow as pa
+import pyarrow.parquet as pq
 
 from coursekit import common, governance, intelligence, pipeline
 
@@ -54,7 +56,10 @@ def index(root, monkeypatch):
 def replay(index):
     source = common.DATA / 'silver/events.parquet'
     source.parent.mkdir(parents=True)
-    source.write_bytes(b'input identity fixture; replay validation only reads its hash')
+    pq.write_table(pa.table({'event_id': ['e0', 'e1', 'e2']}), source)
+    common.write_json(common.DATA / 'manifests/silver.json', {
+        'silver_sha256': common.sha256(source), 'rows': 3,
+    })
     database = common.DATA / 'state/runs/test-run/events.sqlite'
     database.parent.mkdir(parents=True)
     with sqlite3.connect(database) as conn:
@@ -251,6 +256,29 @@ def test_lab08_records_frozen_evaluation_rejection(index, replay, http_report, m
     assert [row['name'] for row in failed] == ['frozen_test_evaluation']
 
 
+def test_silver_lineage_detects_parquet_and_latest_mismatches(replay):
+    source = common.DATA / 'silver/events.parquet'
+    original = source.read_bytes()
+    original_manifest = common.read_json(common.DATA / 'manifests/silver.json')
+    assert governance.silver_lineage_check()['actual_rows'] == 3
+    try:
+        table = pq.read_table(source)
+        rows = table.to_pylist()
+        rows[0]['event_id'] = 'tampered'
+        pq.write_table(pa.Table.from_pylist(rows, schema=table.schema), source)
+        with pytest.raises(ValueError, match='SHA256 differs'):
+            governance.silver_lineage_check()
+        tampered = common.sha256(source)
+        common.write_json(common.DATA / 'manifests/silver.json', {
+            **original_manifest, 'silver_sha256': tampered,
+        })
+        with pytest.raises(ValueError, match='Lab04 latest source_sha256 differs'):
+            governance.silver_lineage_check()
+    finally:
+        source.write_bytes(original)
+        common.write_json(common.DATA / 'manifests/silver.json', original_manifest)
+
+
 @pytest.mark.parametrize('fault', [None, 'all_refused', 'wrong_parameters', 'changed_code_hash', 'changed_freeze'])
 def test_release_gate_integrates_real_frozen_evaluation(index, replay, http_report, fault):
     for lab, name in REPORTS:
@@ -276,7 +304,7 @@ def test_release_gate_integrates_real_frozen_evaluation(index, replay, http_repo
     common.write_json(common.OUT / 'lab06/evaluation_test_extractive.json', evaluation)
     if fault is None:
         result = governance.lab08()
-        assert result['release_ready'] is True and result['passed_checks'] == result['total_checks'] == 8
+        assert result['release_ready'] is True and result['passed_checks'] == result['total_checks'] == 9
     else:
         with pytest.raises(RuntimeError, match='发布检查失败'):
             governance.lab08()
