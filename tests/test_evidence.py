@@ -130,6 +130,33 @@ def submission(make_submission):
     return package
 
 
+def test_project_99_is_separate_from_numbered_labs(workspace, make_submission):
+    common.register_identity(STUDENT, "99")
+    result = common.write_json(common.OUT / "lab99" / "metrics.json", {"requests": 12})
+    assert result["_evidence"]["experiment_id"] == "99"
+    package = make_submission(lab="99")
+    page = package.run_html.read_text(encoding="utf-8")
+    assert "实验/项目 99" in page and "无需现场答辩" in page
+    with pytest.raises(ValueError, match="缺少本实验"):
+        evidence.build_submission(package.root, "09", package.report.name)
+    # A non-Python project may show both conditions in one run.
+    readme = package.report.rename(package.root / "README.md")
+    readme.write_text(f"项目 99 {STUDENT} 分区扫描对照", encoding="utf-8")
+    source = package.root / "query.sql"
+    source.write_text("SELECT 1 + 1;", encoding="utf-8")
+    evidence.build_submission(package.root, "99", readme.name)
+    status = evidence.check_submission(package.root, STUDENT)
+    assert status["experiment_id"] == "99"
+    assert status["status"] == "pending_teacher_screenshot_review"
+    source.write_text("SELECT 1;", encoding="utf-8")
+    with pytest.raises(ValueError, match="哈希变化"):
+        evidence.check_submission(package.root, STUDENT)
+    assert common.normalize_lab("9") == "09"
+    for invalid in ("10", "98", "099", "100"):
+        with pytest.raises(common.IdentityError):
+            common.normalize_lab(invalid)
+
+
 @pytest.mark.parametrize("operation", ["require", "write", "emit", "capture"])
 def test_unregistered_run_fails_before_creating_evidence(workspace, operation):
     marker = workspace / "child-was-started"

@@ -15,6 +15,7 @@ OUT = ROOT / 'outputs'
 _RUN_ID = uuid.uuid4().hex
 _STARTED_AT = datetime.now(timezone.utc).isoformat()
 _WRITTEN = {}
+_LAB_PATTERN = r'(?:0[0-9]|99)'
 
 
 class IdentityError(ValueError):
@@ -31,8 +32,8 @@ def validate_student_id(student_id):
 
 def normalize_lab(lab):
     value = str(lab).zfill(2)
-    if not re.fullmatch(r'0[0-9]', value):
-        raise IdentityError('实验/项目编号必须为00—09。')
+    if not re.fullmatch(_LAB_PATTERN, value):
+        raise IdentityError('实验/项目编号必须为00—09或99。')
     return value
 
 
@@ -110,7 +111,7 @@ def write_json(path, value):
         relative = path.resolve().relative_to(OUT.resolve())
     except ValueError:
         relative = None
-    match = re.fullmatch(r'lab(0[0-9])', relative.parts[0]) if relative and relative.parts else None
+    match = re.fullmatch(rf'lab({_LAB_PATTERN})', relative.parts[0]) if relative and relative.parts else None
     if match:
         meta = evidence_metadata(match[1], path.stem)
         if isinstance(value, dict):
@@ -149,6 +150,8 @@ def render_evidence(record):
     meta = record['_evidence']
     title = f"学号 {meta['student_id']} · 实验/项目 {meta['experiment_id']}"
     heading = html.escape(title)
+    review = ('本项目由教师核对项目文件与运行结果，无需现场答辩。'
+              if meta['experiment_id'] == '99' else '该标识用于证据关联；原创性还须结合代码差异和现场验收。')
     label = html.escape(f"run_id: {meta['run_id']} · {meta['captured_at']} · {meta['stage']}")
     body = html.escape(json.dumps(record, ensure_ascii=False, indent=2, default=str))
     return ('<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
@@ -160,7 +163,7 @@ def render_evidence(record):
             '@media print{header{position:fixed;top:0}main{padding-top:100px}}</style>'
             f'<header><strong>{heading}</strong><small>{label}</small></header>'
             '<main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。'
-            '该标识用于证据关联；原创性还须结合代码差异和现场验收。</p>'
+            f'{review}</p>'
             f'<pre>{body}</pre></main></html>')
 
 
