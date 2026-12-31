@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab99/comparison_details.json",
+  "sha256": "9716860c9e5f2a4eb17caed4bc605f5a8f11577172ddc8951f8b1db7596e8523",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "99",
+    "run_id": "80619caaf58e4d9f8abb3cb9171d09ef",
+    "captured_at": "2026-12-31T10:15:57.807205+00:00",
+    "stage": "comparison"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "project": "课程大作业99：知识库更新后的缓存策略对照",
+  "student_id": "2410311411",
+  "experiment_id": "99",
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "http": "127.0.0.1 ephemeral port, stdlib ThreadingHTTPServer",
+    "retrieval": "coursekit lexical + extractive, k=3, threshold=0.13",
+    "repeats_per_query": 8,
+    "queries": 5,
+    "requests_per_policy_per_phase": 40
+  },
+  "corpus": {
+    "v1": {
+      "source_sha256": "f62dd1a558d6783508a48258452747f7a928c1bc7d6fcb8fb176fc59a8713e97",
+      "index_version": "491f07e86e2591db6d9515702d199939741d774acb660be2866903491bb85202",
+      "active_documents": 13,
+      "quota_minutes": 120,
+      "retention_days": 7
+    },
+    "v2": {
+      "source_sha256": "5d27e31d5733db851b765842bb0616f221e4e01e4ca77fe14922afbca9b1ff49",
+      "index_version": "1556f9ecb8566795bf1620ec297d4eabd9f3439c0cb65f0d5f09bba7e4a5441a",
+      "active_documents": 13,
+      "quota_minutes": 240,
+      "retention_days": 14
+    },
+    "update": "append quota v3 (120→240 minutes) and retention v2 (7→14 days)",
+    "isolation": "both corpora are temporary copies; data/raw and data/indexes are unchanged"
+  },
+  "workload": {
+    "queries": [
+      {
+        "qid": "quota_weekly",
+        "question": "每个用户每周有多少CPU推理时间？",
+        "expect_v1": "120分钟",
+        "expect_v2": "240分钟",
+        "changed": true
+      },
+      {
+        "qid": "quota_minutes",
+        "question": "用户配额每周有多少分钟？",
+        "expect_v1": "120分钟",
+        "expect_v2": "240分钟",
+        "changed": true
+      },
+      {
+        "qid": "log_retention",
+        "question": "运行日志保留多少天？",
+        "expect_v1": "7天",
+        "expect_v2": "14天",
+        "changed": true
+      },
+      {
+        "qid": "cache_fields",
+        "question": "回答缓存键必须包含哪些内容？",
+        "expect_v1": "数据版本",
+        "expect_v2": "数据版本",
+        "changed": false
+      },
+      {
+        "qid": "cache_isolation",
+        "question": "公开用户能否命中内部用户缓存？",
+        "expect_v1": "不得命中",
+        "expect_v2": "不得命中",
+        "changed": false
+      }
+    ],
+    "phase1": "v1: warm cache then repeat 8 times per query for each policy",
+    "phase2": "after HTTP /reindex to v2: repeat the same 8 times per query"
+  },
+  "phase1": {
+    "naive": {
+      "requests": 40,
+      "cache_hits": 35,
+      "cache_misses": 5,
+      "cache_hit_rate": 0.875,
+      "stale_content_returns": 0,
+      "correct_fact_answers": 40,
+      "old_version_responses": 0,
+      "server_mean_ms": 0.2296,
+      "server_p95_ms": 1.542,
+      "client_p95_ms": 24.1209,
+      "hit_server_mean_ms": 0.0078,
+      "miss_server_mean_ms": 1.7821
+    },
+    "versioned": {
+      "requests": 40,
+      "cache_hits": 35,
+      "cache_misses": 5,
+      "cache_hit_rate": 0.875,
+      "stale_content_returns": 0,
+      "correct_fact_answers": 40,
+      "old_version_responses": 0,
+      "server_mean_ms": 0.2385,
+      "server_p95_ms": 1.7282,
+      "client_p95_ms": 23.7465,
+      "hit_server_mean_ms": 0.0078,
+      "miss_server_mean_ms": 1.8531
+    }
+  },
+  "reindex": {
+    "status": 200,
+    "client_ms": 2.3703,
+    "response": {
+      "corpus": "v2",
+      "source_sha256": "5d27e31d5733db851b765842bb0616f221e4e01e4ca77fe14922afbca9b1ff49",
+      "index_version": "1556f9ecb8566795bf1620ec297d4eabd9f3439c0cb65f0d5f09bba7e4a5441a",
+      "active_documents": 13,
+      "chunks": 13
+    }
+  },
+  "phase2": {
+    "naive": {
+      "requests": 40,
+      "cache_hits": 40,
+      "cache_misses": 0,
+      "cache_hit_rate": 1.0,
+      "stale_content_returns": 24,
+      "correct_fact_answers": 16,
+      "old_version_responses": 40,
+      "server_mean_ms": 0.0066,
+      "server_p95_ms": 0.0147,
+      "client_p95_ms": 20.4371,
+      "hit_server_mean_ms": 0.0066,
+      "miss_server_mean_ms": 0.0
+    },
+    "versioned": {
+      "requests": 40,
+      "cache_hits": 35,
+      "cache_misses": 5,
+      "cache_hit_rate": 0.875,
+      "stale_content_returns": 0,
+      "correct_fact_answers": 40,
+      "old_version_responses": 0,
+      "server_mean_ms": 0.175,
+      "server_p95_ms": 1.3172,
+      "client_p95_ms": 26.6381,
+      "hit_server_mean_ms": 0.0075,
+      "miss_server_mean_ms": 1.3481
+    }
+  },
+  "verification": {
+    "source_facts_v1": {
+      "quota_minutes": 120,
+      "retention_days": 7,
+      "quota_version": 2,
+      "retention_version": 1
+    },
+    "source_facts_v2": {
+      "quota_minutes": 240,
+      "retention_days": 14,
+      "quota_version": 3,
+      "retention_version": 2
+    },
+    "source_oracle_match": true,
+    "fresh_oracle_answers_contain_expected": true,
+    "all_http_status_200": true,
+    "versioned_never_returns_stale_content": true,
+    "versioned_all_correct_after_update": true,
+    "naive_reproduces_stale_content": true,
+    "role_isolation_verified": true
+  },
+  "conclusion": "After the knowledge update, naive cache returns stale content for changed facts, while versioned cache invalidates automatically and returns current facts. The cost is one recomputation per query after the source/index version changes.",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "99",
+    "run_id": "a074181170484cb184e94d210d6c1676",
+    "captured_at": "2026-12-31T10:15:59.334929+00:00",
+    "stage": "comparison_details"
+  }
+}

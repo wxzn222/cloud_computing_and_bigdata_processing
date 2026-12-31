@@ -1,0 +1,79 @@
+{
+  "kind": "coursekit.submission",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "99",
+    "run_id": "8b0be1e565364e6b9942edd669c88e5d",
+    "captured_at": "2026-12-31T10:16:49.260739+00:00",
+    "stage": "submission"
+  },
+  "report": {
+    "file": "README.md",
+    "sha256": "ed00de1cae325c155e745c900b35dec06ba7578b93c28588d709f8883cadcc72"
+  },
+  "files": [
+    {
+      "file": "benchmark.py",
+      "sha256": "f1bc7eff1277e17f5beccd08e6c682762d5eb8013e9ab1b1141783220f6f8146"
+    },
+    {
+      "file": "cache_policy.py",
+      "sha256": "690b4933e1751070ab20c0e0c30ce6293772854c1751eda98ebdcd79124b5f17"
+    },
+    {
+      "file": "evidence/80619caaf58e4d9f8abb3cb9171d09ef-comparison.html",
+      "sha256": "0f86d84276dcd9b42ee35a5522986cebf3fc094102d4f3807c0d79a23bb479b9"
+    },
+    {
+      "file": "evidence/80619caaf58e4d9f8abb3cb9171d09ef-comparison.json",
+      "sha256": "abbc7371cbb5b86eade793ffa6ddc51768a69a85f68f5493867d6229048ad2bf"
+    },
+    {
+      "file": "evidence/comparison.png",
+      "sha256": "62018538e9fc92229f1198801c3dfc3f52c5dc1b26188bbc0b014337285d4ec7"
+    },
+    {
+      "file": "evidence/comparison_details.json",
+      "sha256": "9716860c9e5f2a4eb17caed4bc605f5a8f11577172ddc8951f8b1db7596e8523"
+    },
+    {
+      "file": "evidence/comparison_details.json.identity.json",
+      "sha256": "b602b0f0e4a1e88ea8e32ed91e1319027eaa25930f43ddd6666a93ebc753186c"
+    },
+    {
+      "file": "README.md",
+      "sha256": "ed00de1cae325c155e745c900b35dec06ba7578b93c28588d709f8883cadcc72"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "4da0d879b42c91d4accd6c06876b03b74bcb6d45e3bb648ba364f841fbbb5f3b"
+    },
+    {
+      "file": "test_cache_policy.py",
+      "sha256": "19068575a58a91c95045b8ea6fcff55e91313a4afd8ea8fcca153ab47ef8f4ed"
+    }
+  ],
+  "runs": [
+    {
+      "file": "evidence/80619caaf58e4d9f8abb3cb9171d09ef-comparison.json",
+      "sha256": "abbc7371cbb5b86eade793ffa6ddc51768a69a85f68f5493867d6229048ad2bf",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "99",
+        "run_id": "80619caaf58e4d9f8abb3cb9171d09ef",
+        "captured_at": "2026-12-31T10:15:57.807205+00:00",
+        "stage": "comparison"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/comparison.png",
+      "sha256": "62018538e9fc92229f1198801c3dfc3f52c5dc1b26188bbc0b014337285d4ec7"
+    }
+  ],
+  "status": "pending_teacher_screenshot_review",
+  "note": "提交清单仅用于材料预检查，须经授课老师逐张复核后方可验收。"
+}

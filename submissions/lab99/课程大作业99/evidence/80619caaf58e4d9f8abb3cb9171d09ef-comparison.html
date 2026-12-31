@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311411 · 实验/项目 99</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311411 · 实验/项目 99</strong><small>run_id: 80619caaf58e4d9f8abb3cb9171d09ef · 2026-12-31T10:15:57.807205+00:00 · comparison</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。本项目由教师核对项目文件与运行结果，无需现场答辩。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311411&quot;,
+    &quot;experiment_id&quot;: &quot;99&quot;,
+    &quot;run_id&quot;: &quot;80619caaf58e4d9f8abb3cb9171d09ef&quot;,
+    &quot;captured_at&quot;: &quot;2026-12-31T10:15:57.807205+00:00&quot;,
+    &quot;stage&quot;: &quot;comparison&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [
+    {
+      &quot;file&quot;: &quot;outputs/lab99/comparison_details.json&quot;,
+      &quot;sha256&quot;: &quot;9716860c9e5f2a4eb17caed4bc605f5a8f11577172ddc8951f8b1db7596e8523&quot;,
+      &quot;_evidence&quot;: {
+        &quot;schema_version&quot;: 1,
+        &quot;student_id&quot;: &quot;2410311411&quot;,
+        &quot;experiment_id&quot;: &quot;99&quot;,
+        &quot;run_id&quot;: &quot;80619caaf58e4d9f8abb3cb9171d09ef&quot;,
+        &quot;captured_at&quot;: &quot;2026-12-31T10:15:57.807205+00:00&quot;,
+        &quot;stage&quot;: &quot;comparison&quot;
+      }
+    }
+  ],
+  &quot;command&quot;: [
+    &quot;.\\.venv\\Scripts\\python.exe&quot;,
+    &quot;.\\submissions\\lab99\\课程大作业99\\benchmark.py&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;=== Project 99: versioned cache comparison ===\nstudent=2410311411 project=99 queries=5 repeats=8 requests_per_policy_per_phase=40\nv1: quota=120min retention=7d source=f62dd1a558d6 index=491f07e86e25\nv2: quota=240min retention=14d source=5d27e31d5733 index=1556f9ecb856\nphase1-v1 naive    : hits=35/40 misses=5 stale=0 correct=40/40 server_p95=1.542ms http_p95=24.1209ms\nphase1-v1 versioned: hits=35/40 misses=5 stale=0 correct=40/40 server_p95=1.7282ms http_p95=23.7465ms\nphase2-v2 naive    : hits=40/40 misses=0 stale=24 correct=16/40 server_p95=0.0147ms http_p95=20.4371ms\nphase2-v2 versioned: hits=35/40 misses=5 stale=0 correct=40/40 server_p95=1.3172ms http_p95=26.6381ms\nreindex: status=200 corpus=v2 client_ms=2.3703\nverification: http_200=True source_oracle=True versioned_no_stale=True naive_stale=True role_isolation=True\ndetails: outputs/lab99/comparison_details.json\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

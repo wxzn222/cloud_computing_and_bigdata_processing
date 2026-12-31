@@ -1,0 +1,5 @@
+# Run with the course repository's .venv.
+# Standard library covers HTTP, JSON, hashing and tests.
+# Project code also reuses coursekit/intelligence.py and numpy from the course environment.
+#
+# No additional packages are required beyond the course requirements.lock.txt.

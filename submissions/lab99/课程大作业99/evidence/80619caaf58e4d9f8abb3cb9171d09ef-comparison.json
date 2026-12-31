@@ -1,0 +1,33 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311411",
+    "experiment_id": "99",
+    "run_id": "80619caaf58e4d9f8abb3cb9171d09ef",
+    "captured_at": "2026-12-31T10:15:57.807205+00:00",
+    "stage": "comparison"
+  },
+  "result": null,
+  "artifacts": [
+    {
+      "file": "outputs/lab99/comparison_details.json",
+      "sha256": "9716860c9e5f2a4eb17caed4bc605f5a8f11577172ddc8951f8b1db7596e8523",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311411",
+        "experiment_id": "99",
+        "run_id": "80619caaf58e4d9f8abb3cb9171d09ef",
+        "captured_at": "2026-12-31T10:15:57.807205+00:00",
+        "stage": "comparison"
+      }
+    }
+  ],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab99\\课程大作业99\\benchmark.py"
+  ],
+  "exit_code": 0,
+  "stdout": "=== Project 99: versioned cache comparison ===\nstudent=2410311411 project=99 queries=5 repeats=8 requests_per_policy_per_phase=40\nv1: quota=120min retention=7d source=f62dd1a558d6 index=491f07e86e25\nv2: quota=240min retention=14d source=5d27e31d5733 index=1556f9ecb856\nphase1-v1 naive    : hits=35/40 misses=5 stale=0 correct=40/40 server_p95=1.542ms http_p95=24.1209ms\nphase1-v1 versioned: hits=35/40 misses=5 stale=0 correct=40/40 server_p95=1.7282ms http_p95=23.7465ms\nphase2-v2 naive    : hits=40/40 misses=0 stale=24 correct=16/40 server_p95=0.0147ms http_p95=20.4371ms\nphase2-v2 versioned: hits=35/40 misses=5 stale=0 correct=40/40 server_p95=1.3172ms http_p95=26.6381ms\nreindex: status=200 corpus=v2 client_ms=2.3703\nverification: http_200=True source_oracle=True versioned_no_stale=True naive_stale=True role_isolation=True\ndetails: outputs/lab99/comparison_details.json\n",
+  "stderr": ""
+}
